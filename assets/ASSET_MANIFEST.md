@@ -10,3 +10,7 @@
 | furn_sofa_01 | 客厅沙发（FUR-001，P0） | furniture | 参考图已出（2026-12-11）→ 待 Meshy | `assets/furniture/furn_sofa_01_ref.png` | GLB（待） | — | — | 三人位，目标宽约 2.1 m、座高约 0.45 m | — | 深红布艺、卷边扶手、两只奶白抱枕、木腿；纯背景无底座 | 待生成 |
 | furn_coffee_table_01 | 茶几（FUR-002，P0） | furniture | 参考图已出（2026-12-11）→ 待 Meshy | `assets/furniture/furn_coffee_table_01_ref.png` | GLB（待） | — | — | 目标约 1.2×0.6 m、高 0.45 m | — | 暖橡木、圆角桌面、下层搁板、桌面空置 | 待生成 |
 | furn_fireplace_01 | 壁炉（FUR-003，P0） | furniture | 参考图已出（2026-12-11）→ 待 Meshy | `assets/furniture/furn_fireplace_01_ref.png` | GLB（待） | — | — | 目标宽约 1.5 m、高约 1.3 m | 火焰特效独立（代码粒子） | 河石砌体、深色木壁炉台（台面空置）、拱形炉膛+柴火、无火焰 | 待生成 |
+| env_lamppost_01 | 路灯（ENV-004，P1） | environment | 参考图已出（2026-12-11）→ 待 Meshy | `assets/environment/env_lamppost_01_ref.png` | GLB（待） | — | — | 目标高约 3.2 m | 发光独立（代码光源） | 复古黑铸铁、暖琥珀灯罩、灯帽积雪 | 待生成 |
+| env_pine_01 | 松树（ENV-003，P1） | environment | 参考图已出（2026-12-11）→ 待 Meshy | `assets/environment/env_pine_01_ref.png` | GLB（待） | — | — | 目标高 4–6 m，可缩放复用变体 | — | 深绿分层枝叶、积雪、无装饰 | 待生成 |
+| decor_snowman_01 | 雪人（DEC-005，P2） | decorations | 参考图已出（2026-12-11）→ 待 Meshy | `assets/decorations/decor_snowman_01_ref.png` | GLB（待） | — | — | 目标高约 1.4 m | — | 三段雪球、胡萝卜鼻、煤块眼扣、树枝手臂、深红围巾 | 待生成 |
+| decor_wreath_01 | 花环（DEC-003，P1） | decorations | 参考图已出（2026-12-11）→ 待 Meshy | `assets/decorations/decor_wreath_01_ref.png` | GLB（待） | — | — | 目标直径约 0.6 m，挂前门 | — | 松枝、冬青红果、松果、底部红蝴蝶结 | 待生成 |

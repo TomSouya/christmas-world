@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Christmas World — Stage 2 Skeleton</title>
+    <style>
+      html, body { margin: 0; height: 100%; overflow: hidden; background: #0b1626; }
+      #app { position: fixed; inset: 0; }
+      #hud {
+        position: fixed; left: 12px; top: 12px; z-index: 10; color: #eaf2ff;
+        font: 13px/1.6 system-ui, sans-serif; background: rgba(8, 18, 36, .62);
+        padding: 10px 12px; border-radius: 10px; max-width: 340px;
+      }
+      #hud b { color: #ffd98a; }
+      #hud .dim { opacity: .75; }
+    </style>
+  </head>
+  <body>
+    <div id="app"></div>
+    <div id="hud">
+      <b>Christmas World · 阶段 2 骨架</b><br />
+      <span id="status">正在加载场景…</span><br />
+      <span class="dim">WASD / 方向键移动 souya · 拖动鼠标环绕视角 · 滚轮拉近拉远<br />
+      占位说明：Q 版两人（约 1.15 m）+ Meshy 圣诞树；真人比例 GLB 到位后在
+      assets/characters/ 替换，抽绳 / 裙摆届时接动画。</span>
+    </div>
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>

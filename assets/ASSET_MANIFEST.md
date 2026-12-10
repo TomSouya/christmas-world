@@ -1,0 +1,12 @@
+# 资产清单（按 02 资产规范 §8.2 模板登记）
+
+| 资产 ID | 名称 | 类别 | 来源 | 参考图 | 格式 | 面数 | 贴图 | 尺寸/比例 | 动画 | 优化状态 | 验收状态 |
+|---|---|---|---|---|---|---|---|---|---|---|---|
+| chr_souya_q | souya（Q 版，占位） | characters | Meshy（用户生成） | Q 版三视图 | GLB | — | — | Q 版大头比例，骨架内归一化到 1.15 m | 无骨骼；节点拆分走路/坐下 | 网页版 2.5 MB，运行时副本 `public/assets/characters/chr_souya_q.glb` | 已在小镇验收；本项目仅占位，阶段 2 骨架已加载 |
+| chr_ker_q | 可儿（Q 版，占位） | characters | Meshy（用户生成） | Q 版三视图（去底座版） | GLB | — | — | Q 版大头比例，骨架内归一化到 1.15 m | 同上 | 网页版 2.2 MB，运行时副本 `public/assets/characters/chr_ker_q.glb` | 同上 |
+| chr_souya_real | souya | characters | **形象图已定版（2026-12-10）**→ 待 Meshy | 定版写实图（souya v2）+ 真实照片 + 新衣照片 | GLB（待） | — | — | 身高设定 185 cm / 23 岁；模型比例以定版图为准 | 目标：可绑骨骼；抽绳需可摆动（动态基础项） | **定版图（半写实风格化 3D）**：`imagine_media/media-generation-souya-final-single-*.webp`、`...-souya-final-three-views-*.webp`（黑春夏薄款棒球夹克，字母 HGDE NUSHI 黑字白边、奶白连帽、白 T、灰运动裤、白鞋；无底座）。写实版 v2 留作身份参考 | 定版 |
+| chr_ker_real | 可儿 | characters | **形象图已定版（2026-12-10）**→ 待 Meshy | 定版写实图（ker v3）+ 真实照片 7 张 | GLB（待） | — | — | 身高设定 172 cm / 21 岁；模型比例以定版图为准 | 目标：可绑骨骼；裙摆需可摆动（动态基础项） | **定版图（半写实风格化 3D）**：`imagine_media/media-generation-ker-final-single-*.webp`、`...-ker-final-three-views-*.webp`（原造型不变；肤色白皙、淡妆、唇形按本人；背面无纽扣；无底座）。写实版 v3 留作身份参考 | 定版 |
+| env_tree_meshy | 圣诞树（小镇中央同款） | environment | Meshy（用户生成） | 圣诞树照片 | GLB | ≈314k（网页版） | WebP ≤1024 | 高约 9 m（小镇缩放）；骨架内同样缩放到 9 m | 无 | 原模 171 MB → 网页版 2.23 MB，运行时副本 `public/assets/environment/christmas-tree-web.glb` | 已在小镇验收；阶段 2 骨架已加载 |
+| furn_sofa_01 | 客厅沙发（FUR-001，P0） | furniture | 参考图已出（2026-12-11）→ 待 Meshy | `assets/furniture/furn_sofa_01_ref.png` | GLB（待） | — | — | 三人位，目标宽约 2.1 m、座高约 0.45 m | — | 深红布艺、卷边扶手、两只奶白抱枕、木腿；纯背景无底座 | 待生成 |
+| furn_coffee_table_01 | 茶几（FUR-002，P0） | furniture | 参考图已出（2026-12-11）→ 待 Meshy | `assets/furniture/furn_coffee_table_01_ref.png` | GLB（待） | — | — | 目标约 1.2×0.6 m、高 0.45 m | — | 暖橡木、圆角桌面、下层搁板、桌面空置 | 待生成 |
+| furn_fireplace_01 | 壁炉（FUR-003，P0） | furniture | 参考图已出（2026-12-11）→ 待 Meshy | `assets/furniture/furn_fireplace_01_ref.png` | GLB（待） | — | — | 目标宽约 1.5 m、高约 1.3 m | 火焰特效独立（代码粒子） | 河石砌体、深色木壁炉台（台面空置）、拱形炉膛+柴火、无火焰 | 待生成 |

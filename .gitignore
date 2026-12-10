@@ -1,0 +1,8 @@
+node_modules/
+builds/
+dist/
+verify/
+.DS_Store
+*.log
+.env
+assets/**/media-generation-*

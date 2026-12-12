@@ -6,3 +6,7 @@ verify/
 *.log
 .env
 assets/**/media-generation-*
+
+# 本地参考视频不入仓库（关键帧已入库）
+assets/buildings/bldg_house_walkaround_full.mp4
+assets/buildings/bldg_house_orbit_souya_concept.mp4
